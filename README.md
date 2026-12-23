@@ -6,14 +6,14 @@ A practical portfolio covering Python programming, mathematical foundations for 
 
 ## Projects
 
-| Project | Skills demonstrated | Entry point |
-|---|---|---|
-| 01. Python Image Dataset Analyzer | Python, pathlib, functions, dictionaries, file handling | `week-01-python/01_image_dataset_analyzer/main.py` |
-| 02. Image Dataset ML Analyzer | NumPy, image statistics, scikit-learn, train/test split | `week-02-ml-foundations/02_image_dataset_ml/main.py` |
-| 03. OpenCV Image Processing Toolkit | Image I/O, color spaces, transforms, thresholding, filtering | `week-03-opencv/03_image_processing_toolkit/main.py` |
-| 04. Fashion-MNIST Neural Network | PyTorch tensors, datasets, training loops, evaluation | `week-04-pytorch/04_fashion_mnist_mlp/train.py` |
-| 05. Fashion-MNIST CNN Classifier | Conv2D, pooling, feature maps, CNN training | `week-05-cnn/05_fashion_mnist_cnn/train.py` |
-| 06. Custom YOLO Object Detector | Dataset annotation, YOLO training, evaluation, inference, API | `week-06-yolo/06_custom_yolo_detector/` |
+| Project                             | Skills demonstrated                                           | Entry point                                          |
+| ----------------------------------- | ------------------------------------------------------------- | ---------------------------------------------------- |
+| 01. Python Image Dataset Analyzer   | Python, pathlib, functions, dictionaries, file handling       | `week-01-python/01_image_dataset_analyzer/main.py`   |
+| 02. Image Dataset ML Analyzer       | NumPy, image statistics, scikit-learn, train/test split       | `week-02-ml-foundations/02_image_dataset_ml/main.py` |
+| 03. OpenCV Image Processing Toolkit | Image I/O, color spaces, transforms, thresholding, filtering  | `week-03-opencv/03_image_processing_toolkit/main.py` |
+| 04. Fashion-MNIST Neural Network    | PyTorch tensors, datasets, training loops, evaluation         | `week-04-pytorch/04_fashion_mnist_mlp/train.py`      |
+| 05. Fashion-MNIST CNN Classifier    | Conv2D, pooling, feature maps, CNN training                   | `week-05-cnn/05_fashion_mnist_cnn/train.py`          |
+| 06. Custom YOLO Object Detector     | Dataset annotation, YOLO training, evaluation, inference, API | `week-06-yolo/06_custom_yolo_detector/`              |
 
 ## Course map: Days 1–42
 
@@ -78,6 +78,7 @@ Datasets are not bundled in this repository. Each project explains how to obtain
 ## Results and reproducibility
 
 For each project, record:
+
 - Python and library versions.
 - Dataset and split used.
 - Command used to run the experiment.
