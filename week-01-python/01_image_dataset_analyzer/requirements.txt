@@ -1,0 +1,12 @@
+numpy
+Pillow
+scikit-learn
+matplotlib
+opencv-python
+torch
+torchvision
+ultralytics
+fastapi
+uvicorn[standard]
+python-multipart
+pytest>=9.0

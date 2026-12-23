@@ -1,0 +1,27 @@
+{
+    "dataset": "test_images",
+    "total_categories": 3,
+    "total_images": 7,
+    "total_size_mb": 1.53,
+    "categories": {
+        "bird": {
+            "image_count": 2,
+            "percentage": 28.57
+        },
+        "cat": {
+            "image_count": 3,
+            "percentage": 42.86
+        },
+        "dog": {
+            "image_count": 2,
+            "percentage": 28.57
+        }
+    },
+    "formats": {
+        ".jpg": 7
+    },
+    "empty_categories": [],
+    "valid_images": 7,
+    "invalid_images": 0,
+    "invalid_image_paths": []
+}
