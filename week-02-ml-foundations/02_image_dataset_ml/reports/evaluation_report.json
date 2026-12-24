@@ -1,0 +1,62 @@
+{
+    "dataset": "data\\pipeline_test",
+    "total_images": 40,
+    "training_images": 32,
+    "testing_images": 8,
+    "classes": [
+        "class_a",
+        "class_b"
+    ],
+    "features": [
+        "mean_red",
+        "mean_green",
+        "mean_blue",
+        "std_red",
+        "std_green",
+        "std_blue",
+        "aspect_ratio"
+    ],
+    "model": "RandomForestClassifier",
+    "accuracy": 1.0,
+    "classification_report": {
+        "class_a": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+        },
+        "class_b": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            4,
+            0
+        ],
+        [
+            0,
+            4
+        ]
+    ],
+    "class_labels": [
+        "class_a",
+        "class_b"
+    ]
+}
