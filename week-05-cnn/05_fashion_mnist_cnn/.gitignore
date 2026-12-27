@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.env/
+
+# Downloaded datasets
+data/
+
+# Trained model checkpoints
+*.pth
+
+# Generated outputs
+outputs/
