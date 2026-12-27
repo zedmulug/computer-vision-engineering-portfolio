@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.env/
+
+# YOLO model weights
+*.pt
+*.onnx
+
+# Datasets and downloaded images
+dataset/images/
+dataset/labels/
+test_images/
+
+# Training and inference outputs
+runs/
+outputs/
+
+# Experiment artifacts
+*.log
+*.engine
+*.torchscript
