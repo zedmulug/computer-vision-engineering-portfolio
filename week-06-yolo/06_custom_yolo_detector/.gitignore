@@ -10,8 +10,7 @@ venv/
 *.onnx
 
 # Datasets and downloaded images
-dataset/images/
-dataset/labels/
+dataset/
 test_images/
 
 # Training and inference outputs

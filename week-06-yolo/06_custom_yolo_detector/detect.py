@@ -39,7 +39,7 @@ def parse_args():
 
     if args.source.isdigit():
         args.source = int(args.source)
-    elif not Path(args.source).is_file():
+    elif not Path(args.source).exists():
         parser.error(f"Input source not found: {args.source}")
 
     return args

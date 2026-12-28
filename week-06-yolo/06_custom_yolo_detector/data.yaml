@@ -1,9 +1,8 @@
-# Update `path` to the absolute or repository-relative dataset root.
 path: ./dataset
-train: images/train
-val: images/val
-test: images/test
+train: train/images
+val: valid/images
+test: test/images
 
 names:
-  0: cat
-  1: dog
+  0: Cats
+  1: Dogs
