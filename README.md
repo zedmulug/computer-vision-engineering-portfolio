@@ -1,102 +1,185 @@
-# Computer Vision Engineering Portfolio
+# Computer Vision & AI Engineering Portfolio
 
-A practical portfolio covering Python programming, mathematical foundations for machine learning, OpenCV, PyTorch, convolutional neural networks, and YOLO object detection.
+**Zerihun Mulugeta, MSc Computer Science**
 
-> **Status:** Source-code starter portfolio. Run each project in your own environment, verify its outputs, and replace all result placeholders with your measured results before presenting it to employers.
+Computer Science academic transitioning into applied Computer Vision and AI/ML Engineering, with practical experience building image-processing, machine-learning, deep-learning, and object-detection projects using Python.
 
-## Projects
+I have an MSc in Computer Science and approximately 10 years of university teaching experience. I am developing practical engineering skills through hands-on projects involving computer vision, model training, evaluation, and API deployment.
 
-| Project                             | Skills demonstrated                                           | Entry point                                          |
-| ----------------------------------- | ------------------------------------------------------------- | ---------------------------------------------------- |
-| 01. Python Image Dataset Analyzer   | Python, pathlib, functions, dictionaries, file handling       | `week-01-python/01_image_dataset_analyzer/main.py`   |
-| 02. Image Dataset ML Analyzer       | NumPy, image statistics, scikit-learn, train/test split       | `week-02-ml-foundations/02_image_dataset_ml/main.py` |
-| 03. OpenCV Image Processing Toolkit | Image I/O, color spaces, transforms, thresholding, filtering  | `week-03-opencv/03_image_processing_toolkit/main.py` |
-| 04. Fashion-MNIST Neural Network    | PyTorch tensors, datasets, training loops, evaluation         | `week-04-pytorch/04_fashion_mnist_mlp/train.py`      |
-| 05. Fashion-MNIST CNN Classifier    | Conv2D, pooling, feature maps, CNN training                   | `week-05-cnn/05_fashion_mnist_cnn/train.py`          |
-| 06. Custom YOLO Object Detector     | Dataset annotation, YOLO training, evaluation, inference, API | `week-06-yolo/06_custom_yolo_detector/`              |
+**Career interest:** Remote Junior Computer Vision Engineer / Junior AI-ML Engineer opportunities that accept applicants based in Ethiopia.
 
-## Course map: Days 1–42
+**Contact:** [zerihun.mulugeta@wku.edu.et](mailto:zerihun.mulugeta@wku.edu.et)  
+**GitHub:** [zedmulug](https://github.com/zedmulug)
 
-- **Week 1 (Days 1–7):** Python fundamentals, collections, functions, OOP, NumPy, dataset organizer.
-- **Week 2 (Days 8–14):** Linear algebra, image matrices, statistics, probability, gradients, ML fundamentals, dataset analyzer/classifier.
-- **Week 3 (Days 15–21):** OpenCV image loading, properties, resizing, cropping, rotation, color spaces, thresholding, filtering, toolkit.
-- **Week 4 (Days 22–28):** Deep-learning concepts, neural networks, PyTorch, tensors, model construction, training, Fashion-MNIST MLP.
-- **Week 5 (Days 29–35):** CNNs, convolution, feature maps, CNN classifier, evaluation, transfer learning concepts, CNN project.
-- **Week 6 (Days 36–42):** Detection fundamentals, YOLO, annotation, training, metrics, inference/deployment, custom detector project.
+---
 
-## Repository structure
+## Technical Skills
+
+| Area | Technologies and tools |
+|---|---|
+| Programming | Python |
+| Data and numerical computing | NumPy |
+| Machine learning | scikit-learn, feature engineering, model evaluation |
+| Computer vision | OpenCV, image processing, object detection |
+| Deep learning | PyTorch, neural networks, CNNs |
+| Object detection | Ultralytics YOLO11 |
+| API development | FastAPI, REST APIs |
+| Testing and version control | pytest, Git, GitHub |
+
+---
+
+## Featured Projects
+
+### 01. Python Image Dataset Analyzer
+**Technologies:** Python, pathlib, file handling
+
+A utility for organizing and analyzing image datasets.
+
+[View project](week-01-python/01_image_dataset_analyzer/)
+
+### 02. Image Dataset Machine Learning Analyzer
+**Technologies:** Python, NumPy, scikit-learn, Random Forest
+
+An image-analysis project exploring handcrafted image features and classical machine-learning classification.
+
+[View project](week-02-ml-foundations/02_image_dataset_ml/)
+
+### 03. OpenCV Image Processing Toolkit
+**Technologies:** Python, OpenCV
+
+An image-processing toolkit covering image loading, transformations, color spaces, thresholding, and filtering.
+
+[View project](week-03-opencv/03_image_processing_toolkit/)
+
+### 04. Fashion-MNIST Neural Network
+**Technologies:** Python, PyTorch
+
+A neural-network classification project demonstrating tensor operations, model construction, training, and evaluation.
+
+[View project](week-04-pytorch/04_fashion_mnist_mlp/)
+
+### 05. Fashion-MNIST CNN Classifier
+**Technologies:** Python, PyTorch, CNN
+
+A convolutional neural network for image classification using convolutional layers, pooling, and model evaluation.
+
+[View project](week-05-cnn/05_fashion_mnist_cnn/)
+
+### 06. Custom YOLO11 Cat and Dog Detector
+**Technologies:** Python, Ultralytics YOLO11, FastAPI, pytest
+
+A custom object-detection pipeline covering dataset preparation, transfer learning, training, evaluation, inference, and API deployment.
+
+**Training configuration:**
+- Model: YOLO11n
+- Training: 30 epochs
+- Image size: 640
+- Hardware: NVIDIA Tesla T4 through Google Colab
+- Dataset: 128 training, 16 validation, and 16 test images
+
+**Held-out test results:**
+
+| Metric | Result |
+|---|---:|
+| Precision | 38.45% |
+| Recall | 77.92% |
+| mAP@50 | 45.70% |
+| mAP@50–95 | 29.76% |
+
+**Deployment verification:**
+- FastAPI application successfully served the custom model.
+- Cat and dog image requests returned HTTP 200.
+- JSON responses included predicted classes, confidence scores, and bounding-box coordinates.
+- 10 automated tests passed.
+
+**Limitations:** The dataset is small, and test performance shows a substantial generalization gap relative to validation performance. These results are preliminary and should not be interpreted as production-level accuracy.
+
+[View project and technical documentation](week-06-yolo/06_custom_yolo_detector/)
+
+---
+
+## Engineering Practices
+
+My projects emphasize:
+
+- Reproducible training and evaluation workflows.
+- Clear Python project organization.
+- Dataset preparation and annotation management.
+- Model performance measurement and error analysis.
+- API development and inference testing.
+- Automated testing with pytest.
+- Version control and technical documentation.
+
+Datasets, trained model checkpoints, and generated experiment outputs are excluded from Git where appropriate. Individual project documentation explains dataset sources and setup requirements.
+
+---
+
+## Repository Structure
 
 ```text
 computer-vision-engineering-portfolio/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── docs/
-│   ├── COURSE_MAP.md
-│   └── PORTFOLIO_CHECKLIST.md
 ├── week-01-python/
 ├── week-02-ml-foundations/
 ├── week-03-opencv/
 ├── week-04-pytorch/
 ├── week-05-cnn/
-└── week-06-yolo/
+├── week-06-yolo/
+├── docs/
+├── requirements.txt
+└── README.md
 ```
 
-## Environment setup
+Each project folder contains its implementation and project-specific documentation.
 
-Python 3.10 or 3.11 is a sensible starting point for broad compatibility with common computer-vision packages. Create a virtual environment:
+---
+
+## Development Environment
+
+The projects use Python and common computer-vision and machine-learning libraries.
+
+To get started:
 
 ```bash
-python -m venv .venv
+git clone https://github.com/zedmulug/computer-vision-engineering-portfolio.git
+
+cd computer-vision-engineering-portfolio
+
+python -m venv venv
 ```
 
-Windows PowerShell:
+Activate the environment on Windows Command Prompt:
 
-```powershell
-.\.venv\Scripts\Activate.ps1
+```cmd
+venv\Scripts\activate
 ```
 
-macOS/Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-Install the common dependencies:
+Install the repository dependencies:
 
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-PyTorch installation can vary by operating system and accelerator. If the PyTorch install in `requirements.txt` does not match your machine, follow the official selector at https://pytorch.org/get-started/locally/. A CPU-only setup is sufficient to learn and run small experiments; Google Colab can be used for heavier training.
+Some projects require additional datasets or model checkpoints. Refer to their individual README files for instructions.
 
-## Dataset policy
+---
 
-Datasets are not bundled in this repository. Each project explains how to obtain or provide its data. Do not commit private data, huge datasets, virtual environments, caches, or model checkpoints unless there is a clear reason and the repository's size limits allow it.
+## Professional Background
 
-## Results and reproducibility
+**MSc in Computer Science**
 
-For each project, record:
+8+ years of university teaching experience.
 
-- Python and library versions.
-- Dataset and split used.
-- Command used to run the experiment.
-- Hardware used (CPU/GPU).
-- Measured metrics and evaluation method.
-- Limitations and next steps.
+Currently focused on applying computer science and machine-learning foundations to practical computer vision and AI engineering problems.
 
-Do not copy example metrics from tutorials as if they were your own results.
+---
 
-## Portfolio status
+## Contact
 
-- [ ] Run and verify each project locally.
-- [ ] Add genuine screenshots to each project's `assets/` folder.
-- [ ] Replace result placeholders with measured results.
-- [ ] Review code, paths, and error handling.
-- [ ] Add your GitHub profile and contact details.
-- [ ] Pin the strongest finished repositories/projects on GitHub.
+**Zerihun Mulugeta**
 
-## Author
+Email: [zerihun.mulugeta@wku.edu.et](mailto:zerihun.mulugeta@wku.edu.et)
 
-Add your name, GitHub profile, and professional contact details here when you are ready to publish.
+GitHub: [https://github.com/zedmulug](https://github.com/zedmulug)
+
+Open to remote Junior Computer Vision Engineer and AI/ML Engineer opportunities that accept applicants based in Ethiopia.
