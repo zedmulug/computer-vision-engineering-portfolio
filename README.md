@@ -4,7 +4,7 @@
 
 Computer Science academic transitioning into applied Computer Vision and AI/ML Engineering, with practical experience building image-processing, machine-learning, deep-learning, and object-detection projects using Python.
 
-I have an MSc in Computer Science and approximately 10 years of university teaching experience. I am developing practical engineering skills through hands-on projects involving computer vision, model training, evaluation, and API deployment.
+I have an MSc in Computer Science and 10+ years of university teaching experience. I am developing practical engineering skills through hands-on projects involving computer vision, model training, evaluation, and API deployment.
 
 **Career interest:** Remote Junior Computer Vision Engineer / Junior AI-ML Engineer opportunities that accept applicants based in Ethiopia.
 
